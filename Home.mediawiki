@@ -1,1 +1,3 @@
-Please edit https://github.com/supercollider/supercollider.github.io instead, to make it visible on the official SuperCollider homepage wiki
+## Resources
+
+- http://danielnouri.org/docs/SuperColliderHelp/Tutorials/Mark_Polishook_tutorial/Synthesis/1_The_network.html
